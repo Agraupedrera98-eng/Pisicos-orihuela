@@ -1,0 +1,41 @@
+name: Alertas de pisos
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # cada 10 minutos
+  workflow_dispatch:         # permite lanzarlo a mano con un botón
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alertas-pisos
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Buscar anuncios nuevos y avisar por Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python alertas_pisos.py
+
+      - name: Guardar la memoria de anuncios vistos
+        run: |
+          git config user.name "alertas-pisos"
+          git config user.email "alertas-pisos@users.noreply.github.com"
+          git add seen.json
+          git diff --cached --quiet || (git commit -m "Actualizar anuncios vistos" && git push)
