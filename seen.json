@@ -92,7 +92,9 @@
    "https://www.pisos.com/comprar/apartamento-punta_prima_cinuelica_alameda_del_mar03189-64244786313_100500/",
    "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-63366946778_100500/",
    "https://www.pisos.com/comprar/casa-punta_prima_cinuelica_alameda_del_mar03189-54251381638_100500/",
-   "https://www.pisos.com/comprar/atico-los_dolses_montezenia_lomas_de_cabo-63359708509_100500/"
+   "https://www.pisos.com/comprar/atico-los_dolses_montezenia_lomas_de_cabo-63359708509_100500/",
+   "https://www.pisos.com/comprar/piso-los_dolses_montezenia_lomas_de_cabo-46719031905_100500/",
+   "https://www.pisos.com/comprar/casa_adosada-orihuela-69203059548_100500/"
   ],
   "Pisos.com (casas Orihuela)": [
    "https://www.pisos.com/comprar/casa-punta_prima_cinuelica_alameda_del_mar03189-54251381638_100500/",
@@ -132,13 +134,15 @@
    "https://www.pisos.com/comprar/casa-las_filipinas_villamartin_canal_norte03189-63358603939_100500/",
    "https://www.pisos.com/comprar/chalet-cabo_roig_la_zenia_la_regia-52515641676_100500/",
    "https://www.pisos.com/comprar/chalet-las_mojadas_las_ramblas03189-61669154885_100500/",
-   "https://www.pisos.com/comprar/casa-orihuela-67569463636_100500/"
+   "https://www.pisos.com/comprar/casa-orihuela-67569463636_100500/",
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-63366946778_100500/",
+   "https://www.pisos.com/comprar/casa_adosada-orihuela-69203059548_100500/"
   ]
  },
  "fallos": {
   "Gessicon": 0,
   "Sol8 Vidal": 0,
-  "Red Oriol": 3,
+  "Red Oriol": 4,
   "OK Inmobiliaria": 0,
   "Inmoadapta": 0,
   "Pisos.com (pisos Orihuela)": 0,
