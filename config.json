@@ -1,0 +1,65 @@
+{
+  "criterios": {
+    "precio_max": 220000,
+    "margen_orihuela": 10000,
+    "min_habitaciones": 3,
+    "min_banos": 2,
+    "excepcion_precio_menor_de": 160000,
+    "excepcion_min_habitaciones": 2,
+    "excepcion_min_banos": 1,
+    "zonas": [
+      "orihuela", "hurchillo", "la aparecida", "desamparados", "barbarroja",
+      "san bartolome", "raiguero", "torremendo", "correntias", "la murada",
+      "arneva", "redovan", "bigastro", "benejuzar", "benferri", "cox",
+      "callosa de segura", "catral", "almoradi", "rojales", "formentera del segura",
+      "jacarilla", "algorfa", "dolores", "granja de rocamora", "san isidro",
+      "albatera", "los montesinos", "san miguel de salinas", "daya nueva",
+      "daya vieja", "playa flamenca", "cabo roig", "la zenia", "campoamor",
+      "villamartin", "punta prima"
+    ]
+  },
+  "sitios": [
+    {
+      "nombre": "Gessicon",
+      "url": "https://www.gessicon.com/for-sale/en/",
+      "patron_enlace": "/ficha/",
+      "comprobar_zona": true
+    },
+    {
+      "nombre": "Sol8 Vidal",
+      "url": "https://www.sol8vidal.com/for-sale/en/",
+      "patron_enlace": "/ficha/",
+      "comprobar_zona": true
+    },
+    {
+      "nombre": "Red Oriol",
+      "url": "https://www.redoriol.com/pisos-venta-orihuela/",
+      "patron_enlace": "/propiedad/",
+      "comprobar_zona": false
+    },
+    {
+      "nombre": "OK Inmobiliaria",
+      "url": "https://www.okinmobiliaria.es/propiedades/1/venta/",
+      "patron_enlace": "/propiedad/\\d+/",
+      "comprobar_zona": false
+    },
+    {
+      "nombre": "Inmoadapta",
+      "url": "https://inmoadapta.com/propiedades/",
+      "patron_enlace": "/propiedad/\\d+/",
+      "comprobar_zona": true
+    },
+    {
+      "nombre": "Pisos.com (pisos Orihuela)",
+      "url": "https://www.pisos.com/venta/pisos-orihuela/",
+      "patron_enlace": "pisos\\.com/comprar/",
+      "comprobar_zona": false
+    },
+    {
+      "nombre": "Pisos.com (casas Orihuela)",
+      "url": "https://www.pisos.com/venta/casas-orihuela/",
+      "patron_enlace": "pisos\\.com/comprar/",
+      "comprobar_zona": false
+    }
+  ]
+}
