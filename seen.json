@@ -103,7 +103,9 @@
    "https://www.pisos.com/comprar/apartamento-la_florida_la_chismosa_los_altos03189-63422453134_100500/",
    "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-39222229766_100500/",
    "https://www.pisos.com/comprar/apartamento-las_mojadas_las_ramblas03189-45049595110_100500/",
-   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-48408569153_100500/"
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-48408569153_100500/",
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-60855008835_100500/",
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-65898961602_100500/"
   ],
   "Pisos.com (casas Orihuela)": [
    "https://www.pisos.com/comprar/casa-punta_prima_cinuelica_alameda_del_mar03189-54251381638_100500/",
@@ -150,13 +152,14 @@
    "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-63371057179_100500/",
    "https://www.pisos.com/comprar/chalet-cabo_roig_la_zenia_la_regia-39263413066_100500/",
    "https://www.pisos.com/comprar/casa_adosada-las_filipinas_villamartin_canal_norte03189-70069873384_100500/",
-   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-60855008835_100500/"
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-60855008835_100500/",
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-48408569153_100500/"
   ]
  },
  "fallos": {
   "Gessicon": 0,
   "Sol8 Vidal": 0,
-  "Red Oriol": 8,
+  "Red Oriol": 9,
   "OK Inmobiliaria": 0,
   "Inmoadapta": 0,
   "Pisos.com (pisos Orihuela)": 0,
