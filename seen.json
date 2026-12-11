@@ -126,7 +126,17 @@
    "https://www.pisos.com/comprar/piso-playa_flamenca_las_piscinas-49257559386_100500/",
    "https://www.pisos.com/comprar/apartamento-cabo_roig_la_zenia_la_regia-65910251513_100500/",
    "https://www.pisos.com/comprar/casa-dehesa_de_campoamor_aguamarina03189-68384951474_105600/",
-   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-68345746938_109200/"
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-68345746938_109200/",
+   "https://www.pisos.com/comprar/apartamento-dehesa_de_campoamor_aguamarina03189-59229839934_100500/",
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-60843654132_100500/",
+   "https://www.pisos.com/comprar/chalet_adosado-orihuela_pedanias03689-45837301055_995883/",
+   "https://www.pisos.com/comprar/piso-orihuela_orihuela_costa-66730120840_106100/",
+   "https://www.pisos.com/comprar/chalet-orihuela_orihuela_costa-68430350040_105000/",
+   "https://www.pisos.com/comprar/casa-orihuela_pedanias-55840404926_106600/",
+   "https://www.pisos.com/comprar/chalet-orihuela_orihuela_costa-67562480315_106100/",
+   "https://www.pisos.com/comprar/chalet-orihuela_pedanias-52534938789_100500/",
+   "https://www.pisos.com/comprar/chalet-orihuela-66697542754_106100/",
+   "https://www.pisos.com/comprar/casa_adosada-playa_flamenca_las_piscinas-64243940325_100500/"
   ],
   "Pisos.com (casas Orihuela)": [
    "https://www.pisos.com/comprar/casa-punta_prima_cinuelica_alameda_del_mar03189-54251381638_100500/",
@@ -199,13 +209,26 @@
    "https://www.pisos.com/comprar/chalet-orihuela-63430293394_100500/",
    "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-39222229766_100500/",
    "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-63416554014_100500/",
-   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-48426044646_100500/"
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-48426044646_100500/",
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-48370311550_100500/",
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-60843654132_100500/",
+   "https://www.pisos.com/comprar/chalet-orihuela_orihuela_costa-68430350040_105000/",
+   "https://www.pisos.com/comprar/casa-orihuela_pedanias-55840404926_106600/",
+   "https://www.pisos.com/comprar/chalet-orihuela_orihuela_costa-67562480315_106100/",
+   "https://www.pisos.com/comprar/chalet-orihuela_pedanias-52534938789_100500/",
+   "https://www.pisos.com/comprar/chalet-orihuela-66697542754_106100/",
+   "https://www.pisos.com/comprar/casa_adosada-playa_flamenca_las_piscinas-64243940325_100500/",
+   "https://www.pisos.com/comprar/chalet-orihuela-68379164112_100500/",
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-67535962036_108900/",
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-67528807513_108900/",
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-67511447480_108900/",
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-67595338894_108900/"
   ]
  },
  "fallos": {
   "Gessicon": 0,
   "Sol8 Vidal": 0,
-  "Red Oriol": 12,
+  "Red Oriol": 13,
   "OK Inmobiliaria": 0,
   "Inmoadapta": 0,
   "Pisos.com (pisos Orihuela)": 0,
