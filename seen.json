@@ -52,7 +52,8 @@
    "https://inmoadapta.com/propiedad/3413/atico/alquiler-a-largo-plazo/espana/alicante/rafal/comunidad-valenciana/",
    "https://inmoadapta.com/propiedad/3411/villa-de-lujo/reventa/espana/alicante/redovan/redovan/",
    "https://inmoadapta.com/propiedad/3410/apartamento/reventa/espana/alicante/callosa-de-segura/comunidad-valenciana/",
-   "https://inmoadapta.com/propiedad/3409/planta-baja/reventa/espana/alicante/almoradi/centro-urbano-2/"
+   "https://inmoadapta.com/propiedad/3409/planta-baja/reventa/espana/alicante/almoradi/centro-urbano-2/",
+   "https://inmoadapta.com/propiedad/3424/piso/reventa/espana/alicante/orihuela/barrio-de-la-ocarasa/"
   ],
   "Pisos.com (pisos Orihuela)": [
    "https://www.pisos.com/comprar/chalet-orihuela-42590572644_100500/",
@@ -136,7 +137,9 @@
    "https://www.pisos.com/comprar/chalet-orihuela_orihuela_costa-67562480315_106100/",
    "https://www.pisos.com/comprar/chalet-orihuela_pedanias-52534938789_100500/",
    "https://www.pisos.com/comprar/chalet-orihuela-66697542754_106100/",
-   "https://www.pisos.com/comprar/casa_adosada-playa_flamenca_las_piscinas-64243940325_100500/"
+   "https://www.pisos.com/comprar/casa_adosada-playa_flamenca_las_piscinas-64243940325_100500/",
+   "https://www.pisos.com/comprar/chalet-cabo_roig_la_zenia_la_regia-52515641676_100500/",
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-50874451593_100500/"
   ],
   "Pisos.com (casas Orihuela)": [
    "https://www.pisos.com/comprar/casa-punta_prima_cinuelica_alameda_del_mar03189-54251381638_100500/",
@@ -228,7 +231,7 @@
  "fallos": {
   "Gessicon": 0,
   "Sol8 Vidal": 0,
-  "Red Oriol": 13,
+  "Red Oriol": 14,
   "OK Inmobiliaria": 0,
   "Inmoadapta": 0,
   "Pisos.com (pisos Orihuela)": 0,
