@@ -121,7 +121,12 @@
    "https://www.pisos.com/comprar/chalet-cabo_roig_la_zenia_la_regia-67539106449_100500/",
    "https://www.pisos.com/comprar/casa-la_florida_la_chismosa_los_altos03186-68387441251_105600/",
    "https://www.pisos.com/comprar/casa-orihuela_pedanias03311-68382674525_105600/",
-   "https://www.pisos.com/comprar/apartamento-cabo_roig_la_zenia_la_regia-68339528906_105600/"
+   "https://www.pisos.com/comprar/apartamento-cabo_roig_la_zenia_la_regia-68339528906_105600/",
+   "https://www.pisos.com/comprar/chalet-las_mojadas_las_ramblas-63398886322_100500/",
+   "https://www.pisos.com/comprar/piso-playa_flamenca_las_piscinas-49257559386_100500/",
+   "https://www.pisos.com/comprar/apartamento-cabo_roig_la_zenia_la_regia-65910251513_100500/",
+   "https://www.pisos.com/comprar/casa-dehesa_de_campoamor_aguamarina03189-68384951474_105600/",
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-68345746938_109200/"
   ],
   "Pisos.com (casas Orihuela)": [
    "https://www.pisos.com/comprar/casa-punta_prima_cinuelica_alameda_del_mar03189-54251381638_100500/",
@@ -192,16 +197,18 @@
    "https://www.pisos.com/comprar/chalet-orihuela_orihuela_costa-65038622309_103200/",
    "https://www.pisos.com/comprar/chalet_rustico-orihuela_pedanias03315-62582713050_530293/",
    "https://www.pisos.com/comprar/chalet-orihuela-63430293394_100500/",
-   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-39222229766_100500/"
+   "https://www.pisos.com/comprar/chalet-las_filipinas_villamartin_canal_norte03189-39222229766_100500/",
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-63416554014_100500/",
+   "https://www.pisos.com/comprar/chalet-dehesa_de_campoamor_aguamarina03189-48426044646_100500/"
   ]
  },
  "fallos": {
   "Gessicon": 0,
   "Sol8 Vidal": 0,
-  "Red Oriol": 11,
+  "Red Oriol": 12,
   "OK Inmobiliaria": 0,
   "Inmoadapta": 0,
-  "Pisos.com (pisos Orihuela)": 1,
+  "Pisos.com (pisos Orihuela)": 0,
   "Pisos.com (casas Orihuela)": 0
  }
 }
