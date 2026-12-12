@@ -164,7 +164,8 @@
    "https://www.pisos.com/comprar/atico-orihuela_pedanias-68343147721_105600/",
    "https://www.pisos.com/comprar/chalet-orihuela_orihuela_costa-67551757003_106100/",
    "https://www.pisos.com/comprar/piso-orihuela_nucleo_urbano03300-69209411169_107700/",
-   "https://www.pisos.com/comprar/casa-dehesa_de_campoamor_aguamarina03189-57500604365_100500/"
+   "https://www.pisos.com/comprar/casa-dehesa_de_campoamor_aguamarina03189-57500604365_100500/",
+   "https://www.pisos.com/comprar/chalet-punta_prima_cinuelica_alameda_del_mar03189-63357716516_100500/"
   ],
   "Pisos.com (casas Orihuela)": [
    "https://www.pisos.com/comprar/casa-punta_prima_cinuelica_alameda_del_mar03189-54251381638_100500/",
@@ -262,13 +263,14 @@
    "https://www.pisos.com/comprar/chalet-la_florida_la_chismosa_los_altos03189-68392151284_100500/",
    "https://www.pisos.com/comprar/casa_adosada-orihuela_pedanias03313-13343556971_106700/",
    "https://www.pisos.com/comprar/casa_adosada-orihuela_nucleo_urbano03300-61708853469_194200/",
-   "https://www.pisos.com/comprar/chalet-orihuela-68399889656_105000/"
+   "https://www.pisos.com/comprar/chalet-orihuela-68399889656_105000/",
+   "https://www.pisos.com/comprar/chalet-punta_prima_cinuelica_alameda_del_mar03189-63357716516_100500/"
   ]
  },
  "fallos": {
   "Gessicon": 0,
   "Sol8 Vidal": 0,
-  "Red Oriol": 32,
+  "Red Oriol": 33,
   "OK Inmobiliaria": 0,
   "Inmoadapta": 0,
   "Pisos.com (pisos Orihuela)": 0,
