@@ -255,7 +255,11 @@
    "https://www.pisos.com/comprar/chalet-orihuela-68425086736_109200/",
    "https://www.pisos.com/comprar/casa_adosada-las_filipinas_villamartin_canal_norte03189-70083518275_106500/",
    "https://www.pisos.com/comprar/casa-orihuela_orihuela_costa-65851869995_106700/",
-   "https://www.pisos.com/comprar/casa-orihuela_nucleo_urbano03300-68413747655_103200/"
+   "https://www.pisos.com/comprar/casa-orihuela_nucleo_urbano03300-68413747655_103200/",
+   "https://www.pisos.com/comprar/casa-la_florida_la_chismosa_los_altos03186-68409549482_106500/",
+   "https://www.pisos.com/comprar/chalet-las_mojadas_las_ramblas03189-68337555120_100500/",
+   "https://www.pisos.com/comprar/piso-orihuela_orihuela_costa-68392604237_106100/",
+   "https://www.pisos.com/comprar/casa-los_dolses_montezenia_lomas_de_cabo-65052479166_109300/"
   ],
   "Pisos.com (casas Orihuela)": [
    "https://www.pisos.com/comprar/casa-punta_prima_cinuelica_alameda_del_mar03189-54251381638_100500/",
@@ -441,13 +445,15 @@
    "https://www.pisos.com/comprar/casa-orihuela_orihuela_costa-65851869995_106700/",
    "https://www.pisos.com/comprar/chalet-cabo_roig_la_zenia_la_regia-70030874531_100500/",
    "https://www.pisos.com/comprar/casa-las_mojadas_las_ramblas03189-60864877449_106500/",
-   "https://www.pisos.com/comprar/casa-playa_flamenca_las_piscinas-63396163365_108900/"
+   "https://www.pisos.com/comprar/casa-playa_flamenca_las_piscinas-63396163365_108900/",
+   "https://www.pisos.com/comprar/casa-la_florida_la_chismosa_los_altos03186-68409549482_106500/",
+   "https://www.pisos.com/comprar/chalet-orihuela_orihuela_costa-68410077689_106100/"
   ]
  },
  "fallos": {
   "Gessicon": 0,
   "Sol8 Vidal": 0,
-  "Red Oriol": 579,
+  "Red Oriol": 580,
   "OK Inmobiliaria": 0,
   "Inmoadapta": 0,
   "Pisos.com (pisos Orihuela)": 0,
